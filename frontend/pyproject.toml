@@ -1,0 +1,7 @@
+[project]
+name = "ai-inquiry-frontend"
+version = "0.1.0"
+dependencies = [
+    "streamlit==1.41.1",
+    "requests==2.32.3"
+]
